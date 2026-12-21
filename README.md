@@ -1,7 +1,7 @@
 # 💫 About Me
 
-🎓 Final-year **B.Tech (Computer Science)** student at **IIIT Ranchi**  
-💻 Aspiring **Software Engineer** with strong full-stack and backend fundamentals  
+🎓  **B.Tech (Computer Science)** student at **IIIT Ranchi**  
+💻  **Associate Software Engineer at PayU** with strong full-stack and backend fundamentals  
 🚀 Experienced in building **scalable MERN applications** and **real-time systems**  
 🧠 Currently learning **System Design, Advanced JavaScript, Backend Optimization**  
 💬 Ask me about **DSA, React, Node.js, REST APIs, WebSockets**  
